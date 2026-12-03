@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 23:00",
+  "updated": "2026-12-04 01:26",
   "count": 9,
   "data": [
     {
@@ -52,19 +52,19 @@
     },
     {
       "address": "제주 제주시",
-      "subTitle": "주식회사 제원직업전문학교",
-      "title": "(산대특) AI 유튜브 크리에이터 향상과정 : 분석·제작·성장 올인원 패키지",
-      "traStartDate": "2027-01-04",
-      "traEndDate": "2027-03-04",
-      "titleLink": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20263001301001&tracseTme=4&crseTracseSe=C0061&trainstCstmrId=500020051252"
-    },
-    {
-      "address": "제주 제주시",
       "subTitle": "주식회사위니브(WENIVCorp.)",
       "title": "(산대특) AI를 활용한 제주 관광 데이터 분석ㆍ시각화 향상 과정",
       "traStartDate": "2027-01-04",
       "traEndDate": "2027-01-29",
       "titleLink": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20263001383701&tracseTme=2&crseTracseSe=C0061&trainstCstmrId=500045157828"
+    },
+    {
+      "address": "제주 제주시",
+      "subTitle": "주식회사 제원직업전문학교",
+      "title": "(산대특) AI 유튜브 크리에이터 향상과정 : 분석·제작·성장 올인원 패키지",
+      "traStartDate": "2027-01-04",
+      "traEndDate": "2027-03-04",
+      "titleLink": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20263001301001&tracseTme=4&crseTracseSe=C0061&trainstCstmrId=500020051252"
     },
     {
       "address": "제주 서귀포시",
