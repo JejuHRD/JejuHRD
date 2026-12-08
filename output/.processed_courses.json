@@ -254,21 +254,6 @@
       "posting_guide": "output/(산대특)_제주_스마트물류산업_분야_드론배송_실무자_양_posting_guide.txt"
     }
   },
-  "AIG20263001384394_3_2026-12-08_2026-12-21": {
-    "title": "(산대특)드론정비자격 취득을 위한 유지보수 실무자 향상과정",
-    "period": "2026.12.08 ~ 2026.12.21",
-    "generated_at": "2026-11-03T05:11:41.421769",
-    "files": {
-      "cardnews": [
-        "output/(산대특)드론정비자격_취득을_위한_유지보수_실무자_향상_v2_1_cover.png",
-        "output/(산대특)드론정비자격_취득을_위한_유지보수_실무자_향상_v2_2_detail.png",
-        "output/(산대특)드론정비자격_취득을_위한_유지보수_실무자_향상_v2_3_howto.png"
-      ],
-      "blog_txt": "output/(산대특)드론정비자격_취득을_위한_유지보수_실무자_향상_blog_naver.txt",
-      "instagram_caption": "output/(산대특)드론정비자격_취득을_위한_유지보수_실무자_향상_instagram_caption.txt",
-      "posting_guide": "output/(산대특)드론정비자격_취득을_위한_유지보수_실무자_향상_posting_guide.txt"
-    }
-  },
   "AIG20263001247924_6_2027-01-11_2027-02-12": {
     "title": "드론을 활용한 제주관광영상콘텐츠제작 실무자양성과정",
     "period": "2027.01.11 ~ 2027.02.12",
@@ -387,6 +372,36 @@
       "blog_txt": "output/(산대특)_AI를_활용한_제주_관광_데이터_분석ㆍ시각화_blog_naver.txt",
       "instagram_caption": "output/(산대특)_AI를_활용한_제주_관광_데이터_분석ㆍ시각화_instagram_caption.txt",
       "posting_guide": "output/(산대특)_AI를_활용한_제주_관광_데이터_분석ㆍ시각화_posting_guide.txt"
+    }
+  },
+  "AIG20263001384394_3_2026-12-08_2026-12-21": {
+    "title": "(산대특)드론정비자격 취득을 위한 유지보수 실무자 향상과정",
+    "period": "2026.12.08 ~ 2026.12.21",
+    "generated_at": "2026-12-08T09:42:03.874616",
+    "files": {
+      "cardnews": [
+        "output/(산대특)드론정비자격_취득을_위한_유지보수_실무자_향상_v2_1_cover.png",
+        "output/(산대특)드론정비자격_취득을_위한_유지보수_실무자_향상_v2_2_detail.png",
+        "output/(산대특)드론정비자격_취득을_위한_유지보수_실무자_향상_v2_3_howto.png"
+      ],
+      "blog_txt": "output/(산대특)드론정비자격_취득을_위한_유지보수_실무자_향상_blog_naver.txt",
+      "instagram_caption": "output/(산대특)드론정비자격_취득을_위한_유지보수_실무자_향상_instagram_caption.txt",
+      "posting_guide": "output/(산대특)드론정비자격_취득을_위한_유지보수_실무자_향상_posting_guide.txt"
+    }
+  },
+  "AIG20263001383439_2_2026-12-28_2027-02-17": {
+    "title": "[산대특]AI로 만드는 나만의 브랜드 상품기획과 판매페이지 향상 과정",
+    "period": "2026.12.28 ~ 2027.02.17",
+    "generated_at": "2026-12-08T09:42:10.969185",
+    "files": {
+      "cardnews": [
+        "output/[산대특]AI로_만드는_나만의_브랜드_상품기획과_판매페_v2_1_cover.png",
+        "output/[산대특]AI로_만드는_나만의_브랜드_상품기획과_판매페_v2_2_detail.png",
+        "output/[산대특]AI로_만드는_나만의_브랜드_상품기획과_판매페_v2_3_howto.png"
+      ],
+      "blog_txt": "output/[산대특]AI로_만드는_나만의_브랜드_상품기획과_판매페_blog_naver.txt",
+      "instagram_caption": "output/[산대특]AI로_만드는_나만의_브랜드_상품기획과_판매페_instagram_caption.txt",
+      "posting_guide": "output/[산대특]AI로_만드는_나만의_브랜드_상품기획과_판매페_posting_guide.txt"
     }
   }
 }
