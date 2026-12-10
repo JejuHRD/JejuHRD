@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-09 22:15",
-  "count": 7,
+  "updated": "2026-12-10 13:24",
+  "count": 9,
   "data": [
-    {
-      "address": "제주 서귀포시",
-      "subTitle": "주식회사제주도드론",
-      "title": "(산대특) 제주 스마트물류산업 분야 드론배송 실무자 양성과정",
-      "traStartDate": "2026-12-09",
-      "traEndDate": "2026-12-30",
-      "titleLink": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20263001303135&tracseTme=4&crseTracseSe=C0061&trainstCstmrId=500037083746"
-    },
     {
       "address": "제주 서귀포시",
       "subTitle": "중앙컴퓨터직업전문학원",
@@ -57,6 +49,30 @@
       "traStartDate": "2027-01-11",
       "traEndDate": "2027-02-12",
       "titleLink": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20263001247924&tracseTme=6&crseTracseSe=C0061&trainstCstmrId=500035584309"
+    },
+    {
+      "address": "제주 제주시",
+      "subTitle": "한라제과제빵학원",
+      "title": "(산대특) AI활용 호텔디저트 메뉴개발 실무자 향상과정",
+      "traStartDate": "2027-03-08",
+      "traEndDate": "2027-04-01",
+      "titleLink": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20263001383616&tracseTme=5&crseTracseSe=C0061&trainstCstmrId=500038917060"
+    },
+    {
+      "address": "제주 제주시",
+      "subTitle": "한라제과제빵학원",
+      "title": "(산대특) AI활용 호텔디저트 메뉴개발 실무자 향상과정",
+      "traStartDate": "2027-03-08",
+      "traEndDate": "2027-04-08",
+      "titleLink": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20263001383616&tracseTme=6&crseTracseSe=C0061&trainstCstmrId=500038917060"
+    },
+    {
+      "address": "제주 제주시",
+      "subTitle": "한라제과제빵학원",
+      "title": "(산대특) AI활용 호텔디저트 메뉴개발 실무자 향상과정",
+      "traStartDate": "2027-03-13",
+      "traEndDate": "2027-05-09",
+      "titleLink": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20263001383616&tracseTme=7&crseTracseSe=C0061&trainstCstmrId=500038917060"
     }
   ]
 }
