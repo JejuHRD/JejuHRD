@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 02:42",
+  "updated": "2026-12-30 08:04",
   "count": 10,
   "data": [
     {
@@ -28,19 +28,19 @@
     },
     {
       "address": "제주 서귀포시",
-      "subTitle": "드론항공평생교육원",
-      "title": "드론을 활용한 제주관광영상콘텐츠제작 실무자양성과정",
-      "traStartDate": "2027-01-11",
-      "traEndDate": "2027-02-12",
-      "titleLink": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20263001247924&tracseTme=6&crseTracseSe=C0061&trainstCstmrId=500035584309"
-    },
-    {
-      "address": "제주 서귀포시",
       "subTitle": "중앙컴퓨터직업전문학원",
       "title": "[산대특]AI로 만드는 나만의 브랜드 상품기획과 판매페이지 향상 과정",
       "traStartDate": "2027-01-11",
       "traEndDate": "2027-03-03",
       "titleLink": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20263001383439&tracseTme=2&crseTracseSe=C0061&trainstCstmrId=500020018203"
+    },
+    {
+      "address": "제주 서귀포시",
+      "subTitle": "드론항공평생교육원",
+      "title": "드론을 활용한 제주관광영상콘텐츠제작 실무자양성과정",
+      "traStartDate": "2027-01-11",
+      "traEndDate": "2027-02-12",
+      "titleLink": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20263001247924&tracseTme=6&crseTracseSe=C0061&trainstCstmrId=500035584309"
     },
     {
       "address": "제주 제주시",
